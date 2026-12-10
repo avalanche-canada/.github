@@ -1,8 +1,8 @@
-**Asana:** <!-- link to the task -->
+**Asana:** <!-- link to the task (if available) -->
 
 ## TLDR
 
-<!-- One or two sentences: what this PR does and what you need from the reviewer. -->
+<!-- One or two sentences on what this PR does, at a high level. -->
 
 ## What and why
 
